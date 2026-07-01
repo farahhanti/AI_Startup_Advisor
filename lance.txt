@@ -1,0 +1,24 @@
+1. Backend Laravel
+
+cd backend
+php artisan serve
+
+Vous devriez voir quelque chose comme :
+INFO  Server running on [http://127.0.0.1:8000]
+Vérifiez que MongoDB est démarré avant.
+
+2. Frontend React + Vite
+
+Ouvrez un deuxième terminal :
+
+cd frontend
+npm install
+npm run dev
+
+Vous devriez obtenir :
+Local: http://localhost:517
+
+3. Service IA (Qwen Fine-Tuné)
+
+cd qwen_service
+uvicorn app:app --reload --host 0.0.0.0 --port 8001
